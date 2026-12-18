@@ -1,0 +1,63 @@
+.page-controls {
+  position: absolute;
+  bottom: 3%;
+  left: 50%;
+  background: #737373;
+  opacity: 0;
+  transform: translateX(-50%);
+  transition: opacity ease-in-out 0.2s;
+  box-shadow: 0 30px 40px 0 rgba(16, 36, 94, 0.2);
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page-controls button {
+  width: 40px;
+  height: 40px;
+  background: #737373;
+  border: 0;
+  border-radius: 4px;
+}
+
+.page-controls button:enabled:hover {
+  background-color: #eeeeee69;
+}
+
+.page-controls span {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.react-pdf__Document {
+  height: 770px;
+  width: 595px;
+}
+
+.react-pdf__Document:hover .page-controls {
+  opacity: 1;
+}
+
+.react-pdf__Page.prevPage {
+  position: relative;
+  z-index: 1;
+}
+
+.predictor-figure {
+  margin: 0;
+  border: 3px solid rgba(0, 0, 0, 0.5);
+}
+
+.predictor-figure--loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+}
+
+@media only screen and (max-width: 450px) {
+  .predictor-figure {
+    width: 300px;
+  }
+}

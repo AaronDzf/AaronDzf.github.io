@@ -1,0 +1,17 @@
+.capstone-figure {
+  border: 3px solid rgba(0, 0, 0, 0.5);
+  margin: 2px;
+  transition-duration: 1s;
+}
+
+@media only screen and (max-width: 500px) {
+  .capstone-figure {
+    width: 340px;
+  }
+}
+
+@media only screen and (max-width: 450px) {
+  .capstone-figure {
+    width: 300px;
+  }
+}
